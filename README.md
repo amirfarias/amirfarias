@@ -10,7 +10,7 @@ Tenho interesse pelo o desenvoslvimento de jogos e, meu top 3 jogos são:
 
 3: Dark Souls 3
 
-Um objetivo meu neste semestre é aprender diversas áreas o máximo possivel.
+Um objetivo meu neste semestre é deixar de ser incompetente.
 <!--
 **amirfarias/amirfarias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
