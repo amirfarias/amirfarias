@@ -2,7 +2,7 @@
 
 Meu nome é Amir e estou cursando ciência da computação, sou da turma CC1MA Sub A no cesupa.
 
-Tenho interesse pelo o desenvoslvimento de jogos.
+Tenho interesse pela área de desenvoslvimento de jogos.
 <!--
 **amirfarias/amirfarias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
