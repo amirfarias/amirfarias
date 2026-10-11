@@ -1,5 +1,3 @@
-## Bom dia, boa tarde e boa noite. 
-
 Meu nome é Amir e estou cursando ciência da computação, sou da turma CC1MA Sub A no cesupa.
 
 Tenho interesse pela área de desenvoslvimento de jogos.
